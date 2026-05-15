@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Página do Grupo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="page-header">
+            <div>
+                <p class="small-label">Área protegida</p>
+                <h1>Exercício de autenticação JWT</h1>
+            </div>
+        </header>
+
+        <section class="card profile-card">
+            <div class="profile-hero">
+                <img src="public/logo.png" alt="Foto do grupo">
+            </div>
+            <div class="profile-content">
+                <h2>Página do grupo</h2>
+                <p class="subtitle">Área restrita para quem fez login com JWT.</p>
+                <p id="status" class="status"></p>
+                <button id="logout" class="secondary-button">Sair</button>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <p>Desenvolvido por Yago Moura</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

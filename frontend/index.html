@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autenticação JWT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="page-header">
+            <div>
+                <p class="small-label">Autenticação segura</p>
+                <h1>JWT Login</h1>
+            </div>
+        </header>
+
+        <section class="card login-card">
+            <h2>Entrar no sistema</h2>
+            <p class="subtitle">Use suas credenciais para acessar a página do grupo.</p>
+            <form id="login-form">
+                <label>
+                    <span>Usuário</span>
+                    <input type="text" id="username" placeholder="Digite seu usuário" required>
+                </label>
+                <label>
+                    <span>Senha</span>
+                    <input type="password" id="password" placeholder="Digite sua senha" required>
+                </label>
+                <button type="submit" class="primary-button">Entrar</button>
+            </form>
+            <p id="login-message" class="message"></p>
+        </section>
+
+        <footer class="page-footer">
+            <p>Desenvolvido por Yago Moura</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
